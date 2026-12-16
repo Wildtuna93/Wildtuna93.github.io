@@ -1,5 +1,5 @@
 (function () {
-  var STORAGE_KEY = "uk-lang";
+  var STORAGE_KEY = "uk-portfolio-redesign-lang";
 
   var copy = {
     en: {
@@ -26,7 +26,8 @@
       statSolo: "games and apps, just me and AI",
       statSoloWhen: "since 2025",
       cta: "Write to me",
-      marquee: "Puzzles  ·  Card games  ·  Word games  ·  Sports games  ·  Casual games  ·  Brain teasers  ·  Arcade  ·  Action  ·  Runners  ·  Match-3  ·  Quizzes  ·  Simulators  ·  Idle games  ·  Utilities  ·  Trackers  ·  Board games  ·  Educational games  ·  Hyper-casual  ·  ",
+      genresLabel: "Game genres",
+      marquee: "Puzzles  ·  Card games  ·  Word games  ·  Sports games  ·  Casual games  ·  Brain teasers  ·  Arcade  ·  Action  ·  Runners  ·  Match-3  ·  Quizzes  ·  Simulators  ·  Idle games  ·  Utilities  ·  Trackers  ·  Board games  ·  Educational games  ·  Hyper-casual  ·",
       aboutLabel: "About me",
       aboutHello: "Hello",
       aboutP1: "I make mobile games and apps. Since 2019 I take a product from the idea through to release: concept, mechanics, specification, schedule and quality.",
@@ -51,7 +52,7 @@
       skill5t: "Idea and prompt library",
       skill5p: "Over the years I took apart a great many mechanics of mobile games and apps — my own, colleagues’ and ones from the market. Out of that I keep a catalog of ideas, prompts, skills and building blocks for new games. With it, AI builds games faster and better, and spends far fewer tokens on the way.",
       toolsLabel: "I can work with these",
-      tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·\u00A0\u00A0",
+      tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·",
       projectsLabel: "Work examples with AI",
       projectsLead: "Every game here is made from start to finish by me together with AI: idea, specs, code, graphics and store assets.",
       projectsTitle: "Games and apps",
@@ -87,6 +88,8 @@
       g7genre: "Typing arcade",
       g1made: "Solo with AI",
       g1role: "Idea, game design, spec, art direction, AI build",
+      reelGamesLabel: "Games",
+      reelScreenshotsLabel: "Screenshots",
       reelPrev: "Previous game",
       reelNext: "Next game",
       zoomHint: "Tap to enlarge",
@@ -131,7 +134,8 @@
       statSolo: "игр и приложений, только я и AI",
       statSoloWhen: "с 2025",
       cta: "Написать",
-      marquee: "Пазлы  ·  Карточные игры  ·  Словесные игры  ·  Спортивные игры  ·  Казуальные игры  ·  Головоломки  ·  Аркады  ·  Экшен  ·  Раннеры  ·  Матч-3  ·  Викторины  ·  Симуляторы  ·  Кликеры  ·  Утилиты  ·  Трекеры  ·  Настольные игры  ·  Обучающие игры  ·  Гиперказуал  ·  ",
+      genresLabel: "Жанры игр",
+      marquee: "Пазлы  ·  Карточные игры  ·  Словесные игры  ·  Спортивные игры  ·  Казуальные игры  ·  Головоломки  ·  Аркады  ·  Экшен  ·  Раннеры  ·  Матч-3  ·  Викторины  ·  Симуляторы  ·  Кликеры  ·  Утилиты  ·  Трекеры  ·  Настольные игры  ·  Обучающие игры  ·  Гиперказуал  ·",
       aboutLabel: "Обо мне",
       aboutHello: "Привет",
       aboutP1: "Я делаю мобильные игры и приложения с 2019 года. Веду продукт от идеи до релиза: концепт, механика, техническое задание, сроки и качество.",
@@ -156,7 +160,7 @@
       skill5t: "Библиотека механик и промптов",
       skill5p: "За годы работы разобрал множество механик мобильных игр и приложений — своих, коллег и с рынка. Из этого собрался каталог идей, промптов, скиллов и заготовок, из которых собираются новые игры. С ним AI делает игры быстрее и качественнее и тратит заметно меньше токенов.",
       toolsLabel: "Умею работать с этим",
-      tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·\u00A0\u00A0",
+      tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·",
       projectsLabel: "Примеры работ с AI",
       projectsLead: "Каждая игра здесь сделана от начала до конца мной вместе с AI: идея, ТЗ, код, графика и материалы для стора.",
       projectsTitle: "Игры и приложения",
@@ -192,6 +196,8 @@
       g7genre: "Аркада-тренажёр печати",
       g1made: "Соло с AI",
       g1role: "Идея, геймдизайн, ТЗ, арт-дирекшн, сборка с AI",
+      reelGamesLabel: "Игры",
+      reelScreenshotsLabel: "Скриншоты",
       reelPrev: "Предыдущая игра",
       reelNext: "Следующая игра",
       zoomHint: "Нажми, чтобы увеличить",
@@ -236,7 +242,8 @@
       statSolo: "gier i aplikacji, tylko ja i AI",
       statSoloWhen: "od 2025",
       cta: "Napisz",
-      marquee: "Puzzle  ·  Gry karciane  ·  Gry słowne  ·  Gry sportowe  ·  Gry casualowe  ·  Łamigłówki  ·  Arcade  ·  Akcja  ·  Runnery  ·  Match-3  ·  Quizy  ·  Symulatory  ·  Idle  ·  Narzędzia  ·  Trackery  ·  Gry planszowe  ·  Gry edukacyjne  ·  Hyper-casual  ·  ",
+      genresLabel: "Gatunki gier",
+      marquee: "Puzzle  ·  Gry karciane  ·  Gry słowne  ·  Gry sportowe  ·  Gry casualowe  ·  Łamigłówki  ·  Arcade  ·  Akcja  ·  Runnery  ·  Match-3  ·  Quizy  ·  Symulatory  ·  Idle  ·  Narzędzia  ·  Trackery  ·  Gry planszowe  ·  Gry edukacyjne  ·  Hyper-casual  ·",
       aboutLabel: "O mnie",
       aboutHello: "Cześć",
       aboutP1: "Robię gry i aplikacje mobilne. Od 2019 roku prowadzę produkt od pomysłu do wydania: koncept, mechanika, specyfikacja, terminy i jakość.",
@@ -261,7 +268,7 @@
       skill5t: "Biblioteka mechanik i promptów",
       skill5p: "Przez lata rozkładałem na części mnóstwo mechanik gier i aplikacji mobilnych — własnych, kolegów i z rynku. Z tego powstał katalog pomysłów, promptów, skilli i klocków, z których składają się nowe gry. Dzięki niemu AI tworzy gry szybciej i lepiej, zużywając przy tym dużo mniej tokenów.",
       toolsLabel: "Umiem z tym pracować",
-      tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·\u00A0\u00A0",
+      tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·",
       projectsLabel: "Przykłady prac z AI",
       projectsLead: "Każda gra tutaj powstała od początku do końca dzięki mnie i AI: pomysł, specyfikacja, kod, grafika i materiały do sklepu.",
       projectsTitle: "Gry i aplikacje",
@@ -297,6 +304,8 @@
       g7genre: "Arcade do nauki pisania",
       g1made: "Solo z AI",
       g1role: "Pomysł, game design, specyfikacja, kierunek artystyczny, budowa z AI",
+      reelGamesLabel: "Gry",
+      reelScreenshotsLabel: "Zrzuty ekranu",
       reelPrev: "Poprzednia gra",
       reelNext: "Następna gra",
       zoomHint: "Kliknij, aby powiększyć",
@@ -322,7 +331,7 @@
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
-  var locales = { en: "en_US", ru: "ru_RU", pl: "pl_PL" };
+  var galleryLabels = { en: "Gallery", ru: "Галерея", pl: "Galeria" };
 
   function readLang() {
     try {
@@ -347,30 +356,11 @@
     return "en";
   }
 
-  function setMeta(selector, value) {
-    var node = document.querySelector(selector);
-    if (node && value != null) node.setAttribute("content", value);
-  }
-
   function apply(lang) {
     var dict = copy[lang];
     if (!dict) return;
     document.documentElement.lang = lang;
     document.title = dict.metaTitle;
-    setMeta('meta[name="description"]', dict.metaDesc);
-    setMeta('meta[property="og:title"]', dict.metaTitle);
-    setMeta('meta[property="og:description"]', dict.metaDesc);
-    setMeta('meta[property="og:locale"]', locales[lang]);
-    setMeta('meta[name="twitter:title"]', dict.metaTitle);
-    setMeta('meta[name="twitter:description"]', dict.metaDesc);
-    try {
-      var image = new URL("og.png", window.location.href).href;
-      var page = new URL(window.location.pathname, window.location.href).href;
-      setMeta('meta[property="og:image"]', image);
-      setMeta('meta[property="og:url"]', page);
-      setMeta('meta[name="twitter:image"]', image);
-    } catch (e) {}
-
     document.querySelectorAll("[data-i18n]").forEach(function (node) {
       var key = node.getAttribute("data-i18n");
       if (dict[key] != null) node.textContent = dict[key];
@@ -383,7 +373,8 @@
 
     document.querySelectorAll("[data-i18n-aria]").forEach(function (node) {
       var key = node.getAttribute("data-i18n-aria");
-      if (dict[key] != null) node.setAttribute("aria-label", dict[key]);
+      var label = key === "galleryLabel" ? galleryLabels[lang] : dict[key];
+      if (label != null) node.setAttribute("aria-label", label);
     });
 
     document.querySelectorAll(".lang-switch button").forEach(function (button) {
@@ -401,87 +392,100 @@
     });
   });
 
-  var motionStarted = false;
+  function setupStatCounters() {
+    var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reducedMotion.matches || !("IntersectionObserver" in window)) return;
 
-  function startMotion() {
-    if (motionStarted) return;
-    motionStarted = true;
+    document.querySelectorAll("[data-count]").forEach(function (counter) {
+      var target = Number(counter.dataset.count);
+      var animationFrame;
+      var replay;
 
-    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) {
-      document.querySelectorAll(".game-video").forEach(function (video) {
-        video.removeAttribute("autoplay");
-        video.pause();
-      });
-    }
-    var counters = document.querySelectorAll("[data-count]");
-
-    function setCount(node, value) {
-      node.textContent = String(value);
-    }
-
-    function runCount(node) {
-      if (node.dataset.running === "1") return;
-      var target = Number(node.getAttribute("data-count")) || 0;
-      if (reduce) {
-        setCount(node, target);
-        return;
+      function stop() {
+        cancelAnimationFrame(animationFrame);
+        clearTimeout(replay);
+        counter.textContent = String(target);
       }
-      node.dataset.running = "1";
-      var start = performance.now();
-      var duration = 2600;
-      setCount(node, 0);
-      function frame(now) {
-        var t = Math.min(1, (now - start) / duration);
-        var eased = t * t * (3 - 2 * t);
-        setCount(node, Math.round(target * eased));
-        if (t < 1) requestAnimationFrame(frame);
-        else node.dataset.running = "0";
-      }
-      requestAnimationFrame(frame);
-    }
 
-    if (!("IntersectionObserver" in window)) {
-      document.querySelectorAll(".reveal").forEach(function (node) {
-        node.classList.add("is-in");
-      });
-      counters.forEach(runCount);
-      return;
-    }
+      function count() {
+        if (reducedMotion.matches) return;
+        replay = setTimeout(count, 8000);
+        if (document.hidden) return;
+        var started = performance.now();
+        counter.textContent = "0";
 
-    var seen = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-in");
-        seen.unobserve(entry.target);
-      });
-    }, { threshold: 0.18 });
-
-    document.querySelectorAll(".reveal").forEach(function (node) {
-      seen.observe(node);
-    });
-
-    var visibleCounts = new Set();
-    var countObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          visibleCounts.add(entry.target);
-          runCount(entry.target);
-        } else {
-          visibleCounts.delete(entry.target);
+        function animate(now) {
+          var progress = Math.min(1, (now - started) / 2600);
+          var eased = progress * progress * (3 - 2 * progress);
+          counter.textContent = String(Math.round(target * eased));
+          if (progress < 1) animationFrame = requestAnimationFrame(animate);
         }
+        animationFrame = requestAnimationFrame(animate);
+      }
+
+      var observer = new IntersectionObserver(function (entries) {
+        var entry = entries[entries.length - 1];
+        stop();
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.5) count();
+      }, { threshold: 0.5 });
+      observer.observe(counter);
+      reducedMotion.addEventListener("change", function (event) {
+        if (event.matches) stop();
       });
-    }, { threshold: 0.5 });
-
-    counters.forEach(function (node) {
-      countObserver.observe(node);
     });
+  }
 
-    if (!reduce) {
-      setInterval(function () {
-        visibleCounts.forEach(function (node) { runCount(node); });
-      }, 8000);
+  function setupDecorativeMotion() {
+    var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (reducedMotion.matches) return;
+
+    if ("IntersectionObserver" in window) {
+      var reveal = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.06 });
+
+      document.querySelectorAll(".reveal").forEach(function (element) {
+        reveal.observe(element);
+      });
     }
+
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+    var portrait = document.querySelector(".hero-photo");
+    if (portrait) {
+      portrait.addEventListener("pointermove", function (event) {
+        if (reducedMotion.matches || event.pointerType !== "mouse") return;
+        var bounds = portrait.getBoundingClientRect();
+        portrait.classList.add("is-tracking");
+        portrait.style.setProperty("--aura-x", ((event.clientX - bounds.left) / bounds.width - 0.5) * 32 + "px");
+        portrait.style.setProperty("--aura-y", ((event.clientY - bounds.top) / bounds.height - 0.5) * 24 + "px");
+      });
+      portrait.addEventListener("pointerleave", function () {
+        portrait.style.removeProperty("--aura-x");
+        portrait.style.removeProperty("--aura-y");
+      });
+    }
+
+    document.querySelectorAll(".game-info").forEach(function (card) {
+      card.addEventListener("pointermove", function (event) {
+        if (reducedMotion.matches || event.pointerType !== "mouse") return;
+        var bounds = card.getBoundingClientRect();
+        card.style.setProperty("--spot-x", event.clientX - bounds.left + "px");
+        card.style.setProperty("--spot-y", event.clientY - bounds.top + "px");
+      });
+      card.addEventListener("pointerleave", function () {
+        card.style.removeProperty("--spot-x");
+        card.style.removeProperty("--spot-y");
+      });
+    });
+  }
+
+  function setupInteractions() {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     var sections = ["top", "work", "projects", "practice", "contact"]
       .map(function (id) { return document.getElementById(id); })
@@ -517,6 +521,14 @@
     window.addEventListener("scroll", updateNav, { passive: true });
     window.addEventListener("resize", updateNav);
 
+    var activeGameVideo = null;
+
+    function startVideo(video) {
+      if (!video) return;
+      var play = video.play();
+      if (play && play.catch) play.catch(function () {});
+    }
+
     var reel = document.querySelector(".reel");
     if (reel) {
       var track = reel.querySelector(".reel-track");
@@ -541,9 +553,11 @@
           slide.inert = !active;
           var video = slide.querySelector("video");
           if (!video) return;
-          if (active && !reduce) {
-            var play = video.play();
-            if (play && play.catch) play.catch(function () {});
+          video.autoplay = active;
+          if (active) {
+            activeGameVideo = video;
+            video.muted = true;
+            startVideo(video);
           } else {
             video.pause();
           }
@@ -558,15 +572,14 @@
       reelPrevBtns.forEach(function (b) { b.addEventListener("click", function () { step(-1); }); });
       reelNextBtns.forEach(function (b) { b.addEventListener("click", function () { step(1); }); });
       document.addEventListener("keydown", function (event) {
-        if (lightbox && !lightbox.hidden) return;
-        var rect = reel.getBoundingClientRect();
-        if (rect.bottom < 0 || rect.top > window.innerHeight) return;
+        if (!event.target.closest(".reel-games")) return;
         if (event.key === "ArrowLeft") step(-1);
         if (event.key === "ArrowRight") step(1);
       });
       showSlide(0);
     }
 
+    var site = document.getElementById("site");
     var lightbox = document.querySelector(".lightbox");
     var lightboxStage = lightbox ? lightbox.querySelector(".lightbox-stage") : null;
     var zoomOpener = null;
@@ -574,8 +587,12 @@
     function closeZoom() {
       if (!lightbox || lightbox.hidden) return;
       lightbox.hidden = true;
+      site.inert = false;
       document.body.classList.remove("lightbox-open");
-      if (lightboxStage) lightboxStage.replaceChildren();
+      var zoomedVideo = lightboxStage.querySelector("video");
+      if (zoomedVideo) zoomedVideo.pause();
+      lightboxStage.replaceChildren();
+      startVideo(activeGameVideo);
       if (zoomOpener) zoomOpener.focus();
     }
 
@@ -585,21 +602,19 @@
       lightboxStage.replaceChildren();
       if (button.getAttribute("data-zoom") === "video") {
         var src = button.querySelector("video");
+        if (activeGameVideo) activeGameVideo.pause();
         var video = document.createElement("video");
         video.className = "lightbox-video";
         var source = src ? src.querySelector("source") : null;
         video.poster = src ? src.getAttribute("poster") : "";
         video.src = source ? source.getAttribute("src") : "";
         video.muted = true;
+        video.controls = true;
         video.loop = true;
-        video.autoplay = true;
         video.playsInline = true;
         video.setAttribute("aria-label", src ? (src.getAttribute("aria-label") || "") : "");
         lightboxStage.appendChild(video);
-        if (!reduce) {
-          var play = video.play();
-          if (play && play.catch) play.catch(function () {});
-        }
+        startVideo(video);
       } else {
         var image = document.createElement("img");
         image.src = button.getAttribute("data-zoom");
@@ -608,6 +623,7 @@
         lightboxStage.appendChild(image);
       }
       lightbox.hidden = false;
+      site.inert = true;
       document.body.classList.add("lightbox-open");
       var closeBtn = lightbox.querySelector(".lightbox-close");
       if (closeBtn) closeBtn.focus();
@@ -623,7 +639,18 @@
       var closeBtn = lightbox.querySelector(".lightbox-close");
       if (closeBtn) closeBtn.addEventListener("click", closeZoom);
       document.addEventListener("keydown", function (event) {
+        if (lightbox.hidden) return;
         if (event.key === "Escape") closeZoom();
+        if (event.key === "Tab") {
+          var video = lightboxStage.querySelector("video");
+          if (event.shiftKey && document.activeElement === closeBtn) {
+            event.preventDefault();
+            (video || closeBtn).focus();
+          } else if (!video || (!event.shiftKey && document.activeElement === video)) {
+            event.preventDefault();
+            closeBtn.focus();
+          }
+        }
       });
     }
 
@@ -696,29 +723,6 @@
       document.querySelectorAll(".reel-games").forEach(function (el) { el.hidden = true; });
     }
 
-    var shines = document.querySelectorAll(".tools-shine");
-    var shineBox = document.querySelector(".tools-marquee");
-    if (shines.length && shineBox && !reduce) {
-      var SHINE_CYCLE = 12000;
-      var SHINE_IDLE = 0.28;
-      var shineStart = performance.now();
-      function easeInOut(t) { return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
-      function shineFrame(now) {
-        var box = shineBox.getBoundingClientRect();
-        var band = Math.max(260, box.width * 0.35);
-        var phase = ((now - shineStart) % SHINE_CYCLE) / SHINE_CYCLE;
-        var t = phase < SHINE_IDLE ? 0 : easeInOut((phase - SHINE_IDLE) / (1 - SHINE_IDLE));
-        var x = -band + t * (box.width + 2 * band);
-        shines.forEach(function (el) {
-          var r = el.getBoundingClientRect();
-          el.style.backgroundSize = band + "px 100%";
-          el.style.backgroundPosition = (box.left + x - band / 2 - r.left) + "px 0";
-        });
-        requestAnimationFrame(shineFrame);
-      }
-      shines.forEach(function (el) { el.classList.add("shine-js"); });
-      requestAnimationFrame(shineFrame);
-    }
   }
 
   var fromUrl = null;
@@ -729,7 +733,9 @@
   var initial = (fromUrl === "en" || fromUrl === "ru" || fromUrl === "pl") ? fromUrl : detectLang();
   if (fromUrl === "en" || fromUrl === "ru" || fromUrl === "pl") saveLang(fromUrl);
   apply(initial);
-  startMotion();
+  setupInteractions();
+  setupStatCounters();
+  setupDecorativeMotion();
   var reloaded = false;
   try {
     var navEntry = performance.getEntriesByType("navigation")[0];
@@ -740,7 +746,7 @@
   } else if (window.location.hash) {
     var hash = window.location.hash;
     requestAnimationFrame(function () {
-      var target = document.querySelector(hash);
+      var target = document.getElementById(hash.slice(1));
       if (target && !target.hidden && target.scrollIntoView) target.scrollIntoView();
     });
   }
