@@ -679,4 +679,4 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .feature-facts dd { font-size: 14px; }
 }
 @media (max-width: 380px) { .next-game { gap: 10px; } .next-game b { font-size: 17px; } }
-@media (max-width: 480px) { .long-head .section-title { font-size: min(45px, 8.1vw); white-space: nowrap; } }
+@media (max-width: 480px) { .long-head .section-title { font-size: min(45px, 8.1vw); white-space: nowrap; } html:not([lang="en"]) .long-head .section-title { font-size: 7.6vw; } }
