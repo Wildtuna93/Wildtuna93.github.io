@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Vacuum Vanguard</title>
+  <meta name="theme-color" content="#173a80">
+  <link rel="icon" href="icon.jpg">
+  <link rel="apple-touch-icon" href="icon.jpg">
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #122c63; overscroll-behavior: none; }
+    body { display: grid; place-items: center; font-family: "Nunito", "Segoe UI", system-ui, sans-serif; color: #fff; -webkit-user-select: none; user-select: none; }
+    #stage { position: relative; overflow: hidden; background: #1a54a5; }
+    #game { display: block; width: 100%; height: 100%; touch-action: none; outline: none; -webkit-tap-highlight-color: transparent; }
+    #load { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; background: radial-gradient(circle at 50% 42%, #2f7de0, #173a80 72%); transition: opacity .4s; text-align: center; }
+    #load.gone { opacity: 0; pointer-events: none; }
+    #load img { width: 38%; max-width: 190px; border-radius: 22%; box-shadow: 0 14px 34px rgba(0,0,0,.35); }
+    #bar { width: 62%; max-width: 300px; height: 14px; padding: 3px; border-radius: 99px; background: #0d2150; border: 3px solid #fff; box-sizing: content-box; }
+    #fill { height: 100%; width: 0; min-width: 14px; border-radius: 99px; background: #ffb52b; transition: width .2s; }
+    #text { margin: 0 24px; font-weight: 800; font-size: 16px; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" tabindex="-1"></canvas>
+    <div id="load">
+      <img src="icon.jpg" alt="">
+      <div id="bar" role="progressbar" aria-label="Loading"><div id="fill"></div></div>
+      <p id="text">Loading 0%</p>
+    </div>
+  </div>
+  <script>
+    // Unity каждый кадр пишет безобидное предупреждение про сжатую музыку
+    var warn = console.warn;
+    console.warn = function (m) { if (String(m).indexOf("getFrequency()") !== 0) warn.apply(console, arguments); };
+
+    var stage = document.getElementById("stage"), canvas = document.getElementById("game");
+    var load = document.getElementById("load"), fill = document.getElementById("fill"), text = document.getElementById("text");
+    // Поле вертикальное: на широком экране держим форму телефона, на телефоне занимаем всё.
+    function fit() {
+      var w = window.innerWidth, h = window.innerHeight, a = Math.min(Math.max(w / h, 0.42), 0.6);
+      var sw = Math.min(w, h * a), sh = Math.min(h, sw / 0.42);
+      stage.style.width = Math.round(sw) + "px";
+      stage.style.height = Math.round(sh) + "px";
+    }
+    fit();
+    window.addEventListener("resize", fit);
+    document.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+
+    function fail(message) { fill.style.background = "#ff5a4f"; text.textContent = message; }
+
+    var script = document.createElement("script");
+    script.src = "Build/fc1969d9b8ab22b40fcee040a55eeea3.loader.js";
+    script.onload = function () {
+      createUnityInstance(canvas, {
+        dataUrl: "Build/f235081d1c4a8c763f5f2adeb20f9cde.data.unityweb",
+        frameworkUrl: "Build/96e576ce082deb5605be8cddcb7cd3a9.framework.js.unityweb",
+        codeUrl: "Build/cb8f08229ceff8521238e961109d8d8f.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "DefaultCompany",
+        productName: "Vacuum Vanguard",
+        productVersion: "0.1.0",
+        devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
+        showBanner: function (message, type) { if (type === "error") fail("The game could not start in this browser."); console.log(message); }
+      }, function (p) {
+        fill.style.width = Math.round(p * 100) + "%";
+        text.textContent = p < 0.9 ? "Loading " + Math.round(p * 100) + "%" : "Starting…";
+      }).then(function (game) {
+        window.game = game;
+        load.classList.add("gone");
+        canvas.focus();
+      }).catch(function (e) { console.error(e); fail("The game could not start. Please try Chrome or Safari of a recent version."); });
+    };
+    script.onerror = function () { fail("Could not load the game. Check the connection and reload the page."); };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>
