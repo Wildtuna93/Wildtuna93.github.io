@@ -20,7 +20,7 @@
   <meta name="twitter:description" content="Game producer and game designer. Mobile games and apps since 2019. 200+ projects with developers and 100+ solo with AI.">
   <meta name="twitter:image" content="https://wildtuna93.github.io/og.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261223">
+  <link rel="stylesheet" href="css/style.css?v=20261223b">
   <script>
     (function () {
       var l = null;
@@ -147,48 +147,48 @@
 
       <section class="section projects" id="projects">
         <p class="index"><span>04</span> <span data-i18n="projectsLabel">Work examples with AI</span></p>
+        <div class="long-head reveal">
+          <h2 class="section-title heading-glint" data-i18n="vvTime">Made in 8–16 hours</h2>
+          <p class="projects-lead" data-i18n="projectsLead">Every game here is made from start to finish by me together with AI: idea, specs, code, graphics and store assets.</p>
+        </div>
+
+        <!-- Игры на 8–16 часов: каждая отдельной карточкой .feature, одна под другой -->
         <article class="feature reveal" id="vacuum-vanguard">
           <div class="feature-info">
             <div class="feature-top">
               <img class="feature-icon" src="assets/vacuum/icon.jpg" width="512" height="512" alt="">
-              <p class="time-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="vvTime">Made in 8–16 hours</span></p>
+              <h3 class="reel-title feature-title">Vacuum Vanguard</h3>
             </div>
-            <h2 class="reel-title feature-title">Vacuum Vanguard</h2>
             <p class="reel-slogan" data-i18n="vvSlogan">Clean. Shoot. Survive.</p>
-            <p class="feature-desc" data-i18n="vvDesc">A 3D action roguelike. A small robot vacuum with a cannon cleans the house room by room and fights home appliances that have gone mad. After a fight you pick one of three upgrades, so every run builds a different robot.</p>
             <ul class="feature-nums">
-              <li><b>65</b><span data-i18n="vvN1">rooms in 4 houses</span></li>
-              <li><b>15</b><span data-i18n="vvN2">enemies, 3 of them bosses</span></li>
+              <li><b>65</b><span data-i18n="vvN1">rooms</span></li>
+              <li><b>15</b><span data-i18n="vvN2">enemies</span></li>
               <li><b>20</b><span data-i18n="vvN3">upgrades</span></li>
               <li><b>11</b><span data-i18n="vvN4">robot skins</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3.5h17v17h-17zM3.5 10h9.5v10.500M13 10v3.500M13 3.500V6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Level Maker</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.3 8.300h.01M15.7 8.300h.01M12 12h.01M8.3 15.700h.01M15.7 15.700h.01" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg><span>Level Generator</span></li>
             </ul>
-            <dl class="feature-list">
-              <div><dt data-i18n="vvL1t">Enemies</dt><dd data-i18n="vvL1">Toasters throw exploding bread, irons dash across the room, coffee pots leave sticky puddles. Every enemy has a stronger red version, and bosses have several attacks.</dd></div>
-              <div><dt data-i18n="vvL2t">Upgrades</dt><dd data-i18n="vvL2">Extra guns and rockets, frost and toxic bullets, a force field and armor, a wider brush and healing for cleaning. They combine with each other.</dd></div>
-              <div><dt data-i18n="vvL3t">My own level tools</dt><dd data-i18n="vvL3">A Level Maker for building rooms by hand and a level generator that sets up furniture, enemies and difficulty by itself. It made 30 of the 65 rooms.</dd></div>
-            </dl>
-            <p class="feature-meta"><span>Unity</span><span>Android</span><span>Web</span></p>
+            <div class="feature-actions">
+              <a class="btn feature-btn" href="play/vacuum-vanguard/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.8l10-6.8c.6-.4.6-1.2 0-1.6l-10-6.8c-.7-.5-1.6 0-1.6.8z" fill="currentColor"/></svg><span data-i18n="vvPlay">Play now</span></a>
+              <a class="feature-btn btn-line" href="https://github.com/Wildtuna93/Wildtuna93.github.io/releases/latest/download/VacuumVanguard.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 19.500h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="vvApk">Download APK</span></a>
+            </div>
           </div>
 
           <div class="feature-play">
             <div class="play-phone">
               <div class="play-screen">
-                <video class="play-video" autoplay muted loop playsinline poster="assets/vacuum/poster.jpg" width="540" height="960" aria-label="Vacuum Vanguard">
-                  <source src="assets/vacuum/gameplay.mp4" type="video/mp4">
+                <video class="play-video" autoplay muted loop playsinline preload="metadata" poster="assets/vacuum/trailer.jpg" width="720" height="1280" aria-label="Vacuum Vanguard trailer">
+                  <source src="assets/vacuum/trailer.mp4" type="video/mp4">
                 </video>
-                <button type="button" class="btn play-btn" data-play="play/vacuum-vanguard/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.8l10-6.8c.6-.4.6-1.2 0-1.6l-10-6.8c-.7-.5-1.6 0-1.6.8z" fill="currentColor"/></svg><span data-i18n="vvPlay">Play right here</span></button>
+                <button type="button" class="sound-btn" aria-pressed="false" data-i18n-aria="vvSound" aria-label="Trailer sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.5 9.500z" fill="currentColor"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.500a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="off" d="m16 9.5 5 5M21 9.500l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
               </div>
             </div>
-            <p class="play-hint" data-i18n="vvHint">Drag with the mouse or a finger to drive, or use WASD. Stop, and the robot shoots by itself.</p>
-            <a class="text-link play-full" href="play/vacuum-vanguard/" target="_blank" rel="noopener" data-i18n="vvFull">Open on the full screen</a>
           </div>
         </article>
 
         <div class="reel-bar reveal">
           <div class="reel-head">
-            <h2 class="section-title heading-glint" data-i18n="projectsTitle">Games and apps</h2>
-            <p class="time-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="moreTime">Less than 8 hours spent on each</span></p>
-            <p class="projects-lead" data-i18n="projectsLead">Every game here is made from start to finish by me together with AI: idea, specs, code, graphics and store assets.</p>
+            <h2 class="section-title heading-glint" data-i18n="moreTime">Less than 8 hours</h2>
           </div>
           <div class="reel-controls reel-games" role="group" aria-labelledby="games-controls-label">
             <span class="reel-label" id="games-controls-label" data-i18n="reelGamesLabel">Games</span>
@@ -696,6 +696,6 @@
     <div class="lightbox-stage"></div>
   </div>
 
-  <script src="js/main.js?v=20261223"></script>
+  <script src="js/main.js?v=20261223b"></script>
 </body>
 </html>

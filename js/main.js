@@ -53,23 +53,16 @@
       skill5p: "Over the years I took apart a great many mechanics of mobile games and apps — my own, colleagues’ and ones from the market. Out of that I keep a catalog of ideas, prompts, skills and building blocks for new games. With it, AI builds games faster and better, and spends far fewer tokens on the way.",
       toolsLabel: "I can work with these",
       tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·",
+      vvSound: "Trailer sound",
+      vvApk: "Download APK",
       vvTime: "Made in 8–16 hours",
       vvSlogan: "Clean. Shoot. Survive.",
-      vvDesc: "A 3D action roguelike. A small robot vacuum with a cannon cleans the house room by room and fights home appliances that have gone mad. After a fight you pick one of three upgrades, so every run builds a different robot.",
-      vvN1: "rooms in 4 houses",
-      vvN2: "enemies, 3 of them bosses",
+      vvN1: "rooms",
+      vvN2: "enemies",
       vvN3: "upgrades",
       vvN4: "robot skins",
-      vvL1t: "Enemies",
-      vvL1: "Toasters throw exploding bread, irons dash across the room, coffee pots leave sticky puddles. Every enemy has a stronger red version, and bosses have several attacks.",
-      vvL2t: "Upgrades",
-      vvL2: "Extra guns and rockets, frost and toxic bullets, a force field and armor, a wider brush and healing for cleaning. They combine with each other.",
-      vvL3t: "My own level tools",
-      vvL3: "A Level Maker for building rooms by hand and a level generator that sets up furniture, enemies and difficulty by itself. It made 30 of the 65 rooms.",
-      vvPlay: "Play right here",
-      vvHint: "Drag with the mouse or a finger to drive, or use WASD. Stop, and the robot shoots by itself.",
-      vvFull: "Open on the full screen",
-      moreTime: "Less than 8 hours spent on each",
+      vvPlay: "Play now",
+      moreTime: "Less than 8 hours",
       projectsLabel: "Work examples with AI",
       projectsLead: "Every game here is made from start to finish by me together with AI: idea, specs, code, graphics and store assets.",
       projectsTitle: "Games and apps",
@@ -178,23 +171,16 @@
       skill5p: "За годы работы разобрал множество механик мобильных игр и приложений — своих, коллег и с рынка. Из этого собрался каталог идей, промптов, скиллов и заготовок, из которых собираются новые игры. С ним AI делает игры быстрее и качественнее и тратит заметно меньше токенов.",
       toolsLabel: "Умею работать с этим",
       tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·",
+      vvSound: "Звук трейлера",
+      vvApk: "Скачать APK",
       vvTime: "Сделано за 8–16 часов",
       vvSlogan: "Убирай. Стреляй. Выживай.",
-      vvDesc: "3D-экшен с элементами roguelike. Маленький робот-пылесос с пушкой убирает дом комнату за комнатой и сражается со взбесившейся бытовой техникой. После боя выбираешь одно из трёх улучшений, поэтому в каждом забеге робот получается разным.",
-      vvN1: "комнат в 4 домах",
-      vvN2: "врагов, из них 3 босса",
+      vvN1: "комнат",
+      vvN2: "врагов",
       vvN3: "улучшений",
       vvN4: "скинов робота",
-      vvL1t: "Враги",
-      vvL1: "Тостеры бросают взрывающийся хлеб, утюги проносятся через всю комнату, кофейники оставляют липкие лужи. У каждого врага есть усиленная красная версия, а у боссов по несколько атак.",
-      vvL2t: "Улучшения",
-      vvL2: "Дополнительные пушки и ракеты, ледяные и ядовитые пули, силовое поле и броня, широкая щётка и лечение за уборку. Они сочетаются друг с другом.",
-      vvL3t: "Свои инструменты для уровней",
-      vvL3: "Level Maker, чтобы собирать комнаты вручную, и генератор уровней, который сам расставляет мебель и врагов и подбирает сложность. Он сделал 30 комнат из 65.",
-      vvPlay: "Играть прямо здесь",
-      vvHint: "Веди мышкой или пальцем, либо управляй клавишами WASD. Остановись, и робот стреляет сам.",
-      vvFull: "Открыть на весь экран",
-      moreTime: "Меньше 8 часов на каждую",
+      vvPlay: "Играть",
+      moreTime: "Меньше 8 часов",
       projectsLabel: "Примеры работ с AI",
       projectsLead: "Каждая игра здесь сделана от начала до конца мной вместе с AI: идея, ТЗ, код, графика и материалы для стора.",
       projectsTitle: "Игры и приложения",
@@ -303,23 +289,16 @@
       skill5p: "Przez lata rozkładałem na części mnóstwo mechanik gier i aplikacji mobilnych — własnych, kolegów i z rynku. Z tego powstał katalog pomysłów, promptów, skilli i klocków, z których składają się nowe gry. Dzięki niemu AI tworzy gry szybciej i lepiej, zużywając przy tym dużo mniej tokenów.",
       toolsLabel: "Umiem z tym pracować",
       tools: "Cursor  ·  Claude Code  ·  ChatGPT  ·  Jira  ·  Confluence  ·  Figma  ·  Illustrator  ·  Google Sheets  ·  Slack  ·  Trello  ·  Unity  ·",
-      vvTime: "Powstała w 8–16 godzin",
+      vvSound: "Dźwięk zwiastuna",
+      vvApk: "Pobierz APK",
+      vvTime: "Zrobione w 8–16 godzin",
       vvSlogan: "Sprzątaj. Strzelaj. Przetrwaj.",
-      vvDesc: "Gra akcji 3D z elementami roguelike. Mały robot sprzątający z armatą czyści dom pokój po pokoju i walczy z oszalałym sprzętem AGD. Po walce wybierasz jedno z trzech ulepszeń, więc w każdej rozgrywce powstaje inny robot.",
-      vvN1: "pokoi w 4 domach",
-      vvN2: "wrogów, w tym 3 bossów",
+      vvN1: "pokoi",
+      vvN2: "wrogów",
       vvN3: "ulepszeń",
       vvN4: "skórek robota",
-      vvL1t: "Wrogowie",
-      vvL1: "Tostery rzucają wybuchającym chlebem, żelazka szarżują przez cały pokój, dzbanki do kawy zostawiają lepkie kałuże. Każdy wróg ma silniejszą czerwoną wersję, a bossowie mają po kilka ataków.",
-      vvL2t: "Ulepszenia",
-      vvL2: "Dodatkowe działka i rakiety, lodowe i trujące pociski, pole siłowe i pancerz, szersza szczotka i leczenie za sprzątanie. Można je ze sobą łączyć.",
-      vvL3t: "Własne narzędzia do poziomów",
-      vvL3: "Level Maker do ręcznego budowania pokoi oraz generator poziomów, który sam ustawia meble i wrogów i dobiera trudność. Stworzył 30 z 65 pokoi.",
-      vvPlay: "Zagraj tutaj",
-      vvHint: "Prowadź myszką lub palcem albo użyj klawiszy WASD. Zatrzymaj się, a robot sam zacznie strzelać.",
-      vvFull: "Otwórz na pełnym ekranie",
-      moreTime: "Mniej niż 8 godzin na każdą",
+      vvPlay: "Zagraj",
+      moreTime: "Mniej niż 8 godzin",
       projectsLabel: "Przykłady prac z AI",
       projectsLead: "Każda gra tutaj powstała od początku do końca dzięki mnie i AI: pomysł, specyfikacja, kod, grafika i materiały do sklepu.",
       projectsTitle: "Gry i aplikacje",
@@ -631,30 +610,23 @@
     }
 
     var site = document.getElementById("site");
-    // Игра в браузере: загружается только после нажатия. На телефоне сразу открываем её на весь экран.
-    document.querySelectorAll("[data-play]").forEach(function (button) {
-      button.addEventListener("click", function () {
-        var url = button.getAttribute("data-play");
-        if (window.innerWidth <= 700) { window.location.href = url; return; }
-        var screen = button.parentElement;
-        var frame = document.createElement("iframe");
-        frame.className = "play-frame";
-        frame.src = url;
-        frame.title = "Vacuum Vanguard";
-        frame.allow = "autoplay; fullscreen";
-        screen.replaceChildren(frame);
-        frame.addEventListener("load", function () { frame.focus(); });
-      });
-    });
-
-    // Ролик под кнопкой идёт, только пока он на экране; кто просил меньше движения, видит картинку
+    // Трейлер идёт без звука, пока он на экране; звук включает кнопка
     var playVideo = document.querySelector(".play-video");
-    if (playVideo && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { playVideo.autoplay = false; playVideo.pause(); }
-    else if (playVideo && "IntersectionObserver" in window) {
-      new IntersectionObserver(function (items) {
-        if (items[0].isIntersecting) { var p = playVideo.play(); if (p && p.catch) p.catch(function () {}); }
-        else playVideo.pause();
-      }).observe(playVideo);
+    var soundBtn = document.querySelector(".sound-btn");
+    function runTrailer() { var p = playVideo.play(); if (p && p.catch) p.catch(function () {}); }
+    if (playVideo && soundBtn) {
+      soundBtn.addEventListener("click", function () {
+        var on = playVideo.muted;
+        playVideo.muted = !on;
+        soundBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        if (on) { playVideo.currentTime = 0; runTrailer(); }
+      });
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { playVideo.autoplay = false; playVideo.pause(); }
+      else if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (items) {
+          if (items[items.length - 1].isIntersecting) runTrailer(); else playVideo.pause();
+        }).observe(playVideo);
+      }
     }
 
     var lightbox = document.querySelector(".lightbox");
