@@ -504,8 +504,62 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* Vacuum Vanguard: главная работа, игра прямо на странице */
-.long-head { margin-bottom: 38px; }
-.feature + .feature { margin-top: calc(-1 * clamp(28px, 4vw, 60px)); }
+.long-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 32px; margin-bottom: 38px; }
+.feature-reel { position: relative; margin-bottom: clamp(52px, 7vw, 96px); }
+.feature-view { overflow: hidden; border-radius: 24px; transition: height 420ms var(--ease); }
+.feature-track { display: flex; align-items: flex-start; gap: 24px; transition: transform 520ms var(--ease); touch-action: pan-y; }
+.feature-track > .feature { flex: 0 0 100%; margin-bottom: 0; }
+/* Кнопка с иконкой и названием соседней игры */
+.next-game {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 14px;
+  padding: 8px 8px 8px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: #241532;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 220ms var(--ease), box-shadow 220ms var(--ease);
+}
+.next-game:hover { background: #33204a; box-shadow: 0 0 26px #d593ed55; }
+.next-game img { width: 50px; height: 50px; border-radius: 50%; }
+.next-game small { display: block; color: var(--copy); font-size: 13px; line-height: 1.3; }
+.next-game b { display: block; font-size: 19px; font-weight: 650; line-height: 1.25; white-space: nowrap; }
+.next-game.is-back { flex-direction: row-reverse; padding: 8px 10px 8px 8px; }
+.next-game.is-back .next-arrow svg { transform: scaleX(-1); }
+.next-arrow, .edge-arrow { display: grid; place-items: center; flex: none; border-radius: 50%; background: var(--spectrum) no-repeat; color: #160c23; }
+.next-arrow { width: 52px; height: 52px; margin-left: 6px; }
+.is-back .next-arrow { margin: 0 6px 0 0; }
+.next-arrow svg { width: 26px; height: 26px; }
+/* Большие стрелки по краям карточки */
+.edge-arrow {
+  position: absolute;
+  top: 50%;
+  width: 76px;
+  height: 76px;
+  margin-top: -38px;
+  padding: 0;
+  border: 5px solid var(--page);
+  box-sizing: border-box;
+  cursor: pointer;
+  z-index: 2;
+}
+.edge-arrow[hidden] { display: none; }
+.edge-next { right: -26px; }
+.edge-prev { left: -40px; }
+.edge-arrow svg { width: 34px; height: 34px; }
+.edge-arrow:hover { box-shadow: 0 0 30px #d593ed90; }
+@media (prefers-reduced-motion: no-preference) {
+  .edge-next svg, .next-game:not(.is-back) .next-arrow { animation: nudge-next 1.8s ease-in-out infinite; }
+  .edge-prev svg, .is-back .next-arrow { animation: nudge-prev 1.8s ease-in-out infinite; }
+}
+@keyframes nudge-next { 0%, 55%, 100% { transform: none; } 75% { transform: translateX(5px); } }
+@keyframes nudge-prev { 0%, 55%, 100% { transform: none; } 75% { transform: translateX(-5px); } }
+@media (prefers-reduced-motion: reduce) { .feature-view, .feature-track { transition: none; } }
 .feature {
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
@@ -590,6 +644,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sound-btn svg { width: 24px; height: 24px; }
 .sound-btn[aria-pressed="false"] .on, .sound-btn[aria-pressed="true"] .off { display: none; }
 
+@media (max-width: 1240px) { .edge-next { right: -14px; } .edge-prev { left: -26px; } .edge-arrow { width: 58px; height: 58px; margin-top: -29px; border-width: 4px; } .edge-arrow svg { width: 28px; height: 28px; } }
+@media (max-width: 800px) {
+  .long-head { flex-direction: column; align-items: stretch; }
+  .next-game b { white-space: normal; }
+  .next-game > span { flex: 1; }
+  .edge-arrow { display: none; }
+}
 @media (max-width: 800px) {
   .feature { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
   .feature-info { display: contents; }

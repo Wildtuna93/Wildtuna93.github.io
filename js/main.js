@@ -668,6 +668,60 @@
       }
     });
 
+    // Большие игры листаются стрелками по краям, кнопкой с названием соседней игры и пальцем
+    var featureReel = document.querySelector(".feature-reel");
+    if (featureReel) {
+      var featureView = featureReel.querySelector(".feature-view");
+      var featureTrack = featureReel.querySelector(".feature-track");
+      var features = Array.prototype.slice.call(featureTrack.children);
+      var edgePrev = featureReel.querySelector(".edge-prev");
+      var edgeNext = featureReel.querySelector(".edge-next");
+      var nextGame = document.querySelector(".next-game");
+      var featureIndex = 0;
+
+      var fitFeature = function () { featureView.style.height = features[featureIndex].offsetHeight + "px"; };
+      var showFeature = function (index) {
+        featureIndex = Math.max(0, Math.min(features.length - 1, index));
+        featureTrack.style.transform = featureIndex ? "translateX(calc(" + (-100 * featureIndex) + "% - " + (24 * featureIndex) + "px))" : "";
+        features.forEach(function (card, i) {
+          card.inert = i !== featureIndex;
+          card.setAttribute("aria-hidden", i === featureIndex ? "false" : "true");
+        });
+        trailers.forEach(function (trailer) { setSound(trailer, false); });
+        edgePrev.hidden = featureIndex === 0;
+        edgeNext.hidden = featureIndex === features.length - 1;
+        var back = featureIndex === features.length - 1;
+        var other = features[featureIndex + (back ? -1 : 1)];
+        nextGame.classList.toggle("is-back", back);
+        nextGame.querySelector("img").src = other.querySelector(".feature-icon").getAttribute("src");
+        nextGame.querySelector("b").textContent = other.querySelector(".feature-title").textContent;
+        var key = back ? "reelPrev" : "reelNext";
+        var small = nextGame.querySelector("small");
+        small.setAttribute("data-i18n", key);
+        small.textContent = (back ? edgePrev : edgeNext).getAttribute("aria-label");
+        fitFeature();
+      };
+      var showFeatureFromHash = function () {
+        features.forEach(function (card, i) { if (window.location.hash === "#" + card.id) showFeature(i); });
+      };
+      edgePrev.addEventListener("click", function () { showFeature(featureIndex - 1); nextGame.focus({ preventScroll: true }); });
+      edgeNext.addEventListener("click", function () { showFeature(featureIndex + 1); nextGame.focus({ preventScroll: true }); });
+      nextGame.addEventListener("click", function () { showFeature(featureIndex + (nextGame.classList.contains("is-back") ? -1 : 1)); });
+      var swipe = null;
+      featureView.addEventListener("touchstart", function (event) { swipe = event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null; }, { passive: true });
+      featureView.addEventListener("touchend", function (event) {
+        if (!swipe) return;
+        var dx = event.changedTouches[0].clientX - swipe.x, dy = event.changedTouches[0].clientY - swipe.y;
+        swipe = null;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) showFeature(featureIndex + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+      if ("ResizeObserver" in window) { var sizes = new ResizeObserver(fitFeature); features.forEach(function (card) { sizes.observe(card); }); }
+      window.addEventListener("hashchange", showFeatureFromHash);
+      showFeature(0);
+      showFeatureFromHash();
+      featureView.scrollLeft = 0;
+    }
+
     var lightbox = document.querySelector(".lightbox");
     var lightboxStage = lightbox ? lightbox.querySelector(".lightbox-stage") : null;
     var zoomOpener = null;

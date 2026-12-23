@@ -20,7 +20,7 @@
   <meta name="twitter:description" content="Game producer and game designer. Mobile games and apps since 2019. 200+ projects with developers and 100+ solo with AI.">
   <meta name="twitter:image" content="https://wildtuna93.github.io/og.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=20261223e">
+  <link rel="stylesheet" href="css/style.css?v=20261223f">
   <script>
     (function () {
       var l = null;
@@ -148,12 +148,21 @@
       <section class="section projects" id="projects">
         <p class="index"><span>04</span> <span data-i18n="projectsLabel">Work examples with AI</span></p>
         <div class="long-head reveal">
+          <div>
           <h2 class="section-title heading-glint" data-i18n="vvTime">Made in 8–16 hours</h2>
           <p class="projects-lead" data-i18n="projectsLead">Every game here is made from start to finish by me together with AI: idea, specs, code, graphics and store assets.</p>
+          </div>
+          <button type="button" class="next-game">
+            <img src="assets/latte/icon.jpg" width="512" height="512" alt="">
+            <span><small data-i18n="reelNext">Next game</small><b>Layer Latte</b></span>
+            <i class="next-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12h14.500M12.500 5.500 19 12l-6.500 6.500" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i>
+          </button>
         </div>
 
-        <!-- Игры на 8–16 часов: каждая отдельной карточкой .feature, одна под другой -->
-        <article class="feature reveal" id="vacuum-vanguard">
+        <!-- Игры на 8–16 часов: каждая отдельной карточкой .feature, листаются стрелками. Новую игру добавлять последней в .feature-track -->
+        <div class="feature-reel reveal">
+        <div class="feature-view"><div class="feature-track">
+        <article class="feature" id="vacuum-vanguard">
           <div class="feature-info">
             <div class="feature-top">
               <img class="feature-icon" src="assets/vacuum/icon.jpg" width="512" height="512" alt="">
@@ -194,7 +203,7 @@
           </div>
         </article>
 
-        <article class="feature feature-latte reveal" id="layer-latte">
+        <article class="feature feature-latte" id="layer-latte">
           <div class="feature-info">
             <div class="feature-top">
               <img class="feature-icon" src="assets/latte/icon.jpg" width="512" height="512" alt="">
@@ -230,6 +239,10 @@
             </div>
           </div>
         </article>
+        </div></div>
+        <button type="button" class="edge-arrow edge-prev" data-i18n-aria="reelPrev" aria-label="Previous game" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.500 12H5M11.500 5.500 5 12l6.500 6.500" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="edge-arrow edge-next" data-i18n-aria="reelNext" aria-label="Next game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.500 12h14.500M12.500 5.500 19 12l-6.500 6.500" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
 
         <div class="reel-bar reveal">
           <div class="reel-head">
@@ -741,6 +754,6 @@
     <div class="lightbox-stage"></div>
   </div>
 
-  <script src="js/main.js?v=20261223e"></script>
+  <script src="js/main.js?v=20261223f"></script>
 </body>
 </html>
