@@ -65,6 +65,14 @@
       vvN4: "robot skins",
       vvPlay: "Play in browser (WebGL)",
       vvGenre: "3D action roguelike",
+      llSlogan: "Pour. Serve. Enjoy.",
+      llN1: "levels",
+      llN2: "drinks",
+      llN3: "guests",
+      llN4: "guest items",
+      llN5: "Endless mode",
+      llN6: "2-minute shifts",
+      llGenre: "Cozy pouring puzzle",
       moreTime: "Less than 8 hours",
       projectsLabel: "Work examples with AI",
       projectsLead: "Every game here is made from start to finish by me together with AI: idea, specs, code, graphics and store assets.",
@@ -186,6 +194,14 @@
       vvN4: "скинов робота",
       vvPlay: "Играть в браузере (WebGL)",
       vvGenre: "3D-экшен, roguelike",
+      llSlogan: "Наливай. Подавай. Наслаждайся.",
+      llN1: "уровней",
+      llN2: "напитков",
+      llN3: "гостей",
+      llN4: "предметов гостей",
+      llN5: "Бесконечный режим",
+      llN6: "Смены по 2 минуты",
+      llGenre: "Уютная головоломка",
       moreTime: "Меньше 8 часов",
       projectsLabel: "Примеры работ с AI",
       projectsLead: "Каждая игра здесь сделана от начала до конца мной вместе с AI: идея, ТЗ, код, графика и материалы для стора.",
@@ -307,6 +323,14 @@
       vvN4: "skórek robota",
       vvPlay: "Zagraj w przeglądarce (WebGL)",
       vvGenre: "Roguelike akcji 3D",
+      llSlogan: "Nalewaj. Podawaj. Ciesz się.",
+      llN1: "poziomów",
+      llN2: "napojów",
+      llN3: "gości",
+      llN4: "przedmiotów gości",
+      llN5: "Tryb bez końca",
+      llN6: "2-minutowe zmiany",
+      llGenre: "Przytulna gra logiczna",
       moreTime: "Mniej niż 8 godzin",
       projectsLabel: "Przykłady prac z AI",
       projectsLead: "Każda gra tutaj powstała od początku do końca dzięki mnie i AI: pomysł, specyfikacja, kod, grafika i materiały do sklepu.",
@@ -620,23 +644,29 @@
 
     var site = document.getElementById("site");
     // Трейлер идёт без звука, пока он на экране; звук включает кнопка
-    var playVideo = document.querySelector(".play-video");
-    var soundBtn = document.querySelector(".sound-btn");
-    function runTrailer() { var p = playVideo.play(); if (p && p.catch) p.catch(function () {}); }
-    if (playVideo && soundBtn) {
-      soundBtn.addEventListener("click", function () {
-        var on = playVideo.muted;
-        playVideo.muted = !on;
-        soundBtn.setAttribute("aria-pressed", on ? "true" : "false");
-        if (on) { playVideo.currentTime = 0; runTrailer(); }
+    var trailers = Array.prototype.slice.call(document.querySelectorAll(".play-video")).map(function (video) {
+      return { video: video, button: video.parentNode.querySelector(".sound-btn") };
+    });
+    function runTrailer(video) { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
+    function setSound(trailer, on) {
+      trailer.video.muted = !on;
+      trailer.button.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    trailers.forEach(function (trailer) {
+      var video = trailer.video;
+      trailer.button.addEventListener("click", function () {
+        var on = video.muted;
+        trailers.forEach(function (other) { setSound(other, false); });
+        setSound(trailer, on);
+        if (on) { video.currentTime = 0; runTrailer(video); }
       });
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { playVideo.autoplay = false; playVideo.pause(); }
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { video.autoplay = false; video.pause(); }
       else if ("IntersectionObserver" in window) {
         new IntersectionObserver(function (items) {
-          if (items[items.length - 1].isIntersecting) runTrailer(); else playVideo.pause();
-        }).observe(playVideo);
+          if (items[items.length - 1].isIntersecting) runTrailer(video); else video.pause();
+        }).observe(video);
       }
-    }
+    });
 
     var lightbox = document.querySelector(".lightbox");
     var lightboxStage = lightbox ? lightbox.querySelector(".lightbox-stage") : null;
