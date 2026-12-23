@@ -552,6 +552,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .feature-btn svg { width: 26px; height: 26px; }
 .btn-line { border: 1px solid var(--accent); color: var(--ink); transition: background-color 220ms var(--ease); }
 .btn-line:hover { background: #c9a8ff26; }
+.feature-dev { display: flex; align-items: flex-start; gap: 14px; margin-top: 28px; }
+.feature-dev p { max-width: 54ch; color: var(--copy); font-size: 15px; line-height: 1.5; }
+.feature-dev b { display: block; color: var(--ink); font-size: 16px; font-weight: 600; }
+.dev-key { flex: none; margin-top: 3px; padding: 4px 14px; border-radius: 999px; background: #6a7793; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .04em; }
 .feature-play { display: flex; justify-content: center; }
 .play-phone { width: min(100%, 372px); padding: 5px; border-radius: 34px; background: var(--spectrum); }
 .play-screen { position: relative; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 29px; background: #122c63; }
@@ -578,6 +582,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .feature-info { display: contents; }
   .feature-play { order: 1; margin-top: 28px; }
   .feature-actions { order: 2; justify-content: center; }
+  .feature-dev { order: 3; }
 }
 @media (max-width: 700px) {
   .long-head { margin-bottom: 22px; }
